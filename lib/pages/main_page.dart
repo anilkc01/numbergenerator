@@ -47,7 +47,7 @@ class _MainPageState extends State<MainPage> {
                 child: Column(
                   mainAxisAlignment: .center,
                   children: [
-                    Text("Select the greater number"),
+                    Text("Tap the greater number", style: TextStyle(fontSize: 18, fontWeight: .bold),),
                     const SizedBox(height: 50),
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceEvenly,
